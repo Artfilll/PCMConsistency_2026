@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "PCMConsistency_2026: methods for improving the consistency of pairwise comparison matrices"
+authors:
+  - family-names: Filippov
+    given-names: "A. A."
+    affiliation: "Peter the Great St. Petersburg Polytechnic University"
+  - family-names: Parkhomenko
+    given-names: "V. A."
+    affiliation: "Peter the Great St. Petersburg Polytechnic University"
+date-released: 2026-12-26
+license: GPL-3.0-only
+repository-code: "https://github.com/Artfilll/PCMConsistency_2026"
